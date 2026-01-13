@@ -1,0 +1,24 @@
+
+{
+  "name": "أركان - نظام الفريق",
+  "short_name": "ARKAN",
+  "description": "نظام تواصل وإدارة مهام فريق أركان المشفر",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#b58e2d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=Arkan&backgroundColor=b58e2d",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=Arkan&backgroundColor=b58e2d",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
